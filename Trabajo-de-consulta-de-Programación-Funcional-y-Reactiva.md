@@ -94,6 +94,5 @@ Nº | Integral | f(x) | Intervalo | Valor esperado | Valor obtenido (Simpson)
 </li>
 </ul>
 <hr>
-<p>Si necesitas agregar capturas, gráficos, ejecutar todo el código o completarlo con los valores reales obtenidos, puedo hacerlo.</p></body></html><!--EndFragment-->
 </body>
 </html>
